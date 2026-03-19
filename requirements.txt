@@ -1,0 +1,6 @@
+langchain==0.3.28
+langchain-google-genai==2.1.12
+langchain-community==0.3.19
+langchain-core==0.3.42
+python-dotenv
+duckduckgo-search
